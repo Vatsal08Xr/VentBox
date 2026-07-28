@@ -518,7 +518,7 @@
       yesBtn.innerHTML = 'Yes';
       cancelBtn.innerHTML = 'Cancel';
       yesBtn.onclick = function() { showConfirm2(text); };
-      cancelBtn.onclick = function() { closeConfirm(); };
+      cancelBtn.onclick = function() { closeConfirm(); discardMessage(); };
       document.getElementById('confirm-screen').classList.add('active');
     }
 
@@ -531,7 +531,7 @@
       yesBtn.innerHTML = 'I know';
       cancelBtn.innerHTML = 'Cancel';
       yesBtn.onclick = function() { closeConfirm(); performCopy(text); };
-      cancelBtn.onclick = function() { closeConfirm(); };
+      cancelBtn.onclick = function() { closeConfirm(); discardMessage(); };
     }
 
     function closeConfirm() { document.getElementById('confirm-screen').classList.remove('active'); }
